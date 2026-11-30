@@ -134,7 +134,7 @@ _Research papers on collision detection, distance and proximity queries, and sup
 #### Survey
 
 * Collision Detection: A Survey (2007), S. Kockara et al. [[pdf](https://pdfs.semanticscholar.org/250e/296b4b4c1b7ac0229e57d6638fe81188121e.pdf)]
-* 3D collision detection: a survey (2001), P. Jiménez et al. [[pdf](https://users.soe.ucsc.edu/~pang/161/w06/notes/jtt01.pdf)]
+* 3D collision detection: a survey (2001), P. Jiménez et al. [[pdf](http://web.archive.org/web/20251208222522/https://users.soe.ucsc.edu/~pang/161/w06/notes/jtt01.pdf)]
 
 ## [Books](#contents)
 
@@ -173,7 +173,7 @@ _Articles, talks, tutorials, and blog posts about collision detection and relate
   * [Bounding Volume Hierarchy Optimization through Agglomerative Treelet Restructuring](https://www.highperformancegraphics.org/wp-content/uploads/2015/Papers-Session1/apresentacao.pdf) ([paper](http://dl.acm.org/citation.cfm?id=2790065), [code](https://github.com/leonardo-domingues/atrbvh)) by Leonardo R. Domingues and Helio Pedrini.
   * [Dynamic AABB Tree](http://www.randygaul.net/2013/08/06/dynamic-aabb-tree/) by [Randy Gaul](http://www.randygaul.net/about/)
   * [Efficient BVH Construction via Approximate Agglomerative Clustering](http://dl.acm.org/citation.cfm?id=2492054) ([pdf](http://repository.cmu.edu/cgi/viewcontent.cgi?article=3602&context=compsci)) by Yan Gu et al.
-  * [Octree vs BVH](http://thomasdiewald.com/blog/?p=1488) by [Thomas Diewald](http://thomasdiewald.com/blog/?page_id=14)
+  * [Octree vs BVH](http://web.archive.org/web/20250117224726/http://thomasdiewald.com/blog/?p=1488) by [Thomas Diewald](http://thomasdiewald.com/blog/?page_id=14)
 
 ## [Other Awesome Lists](#contents)
 
